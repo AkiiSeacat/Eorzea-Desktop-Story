@@ -1,10 +1,10 @@
 <div align="center">
   <img src="./assets/cover-v1.jpg" width="100%" alt="艾欧泽亚桌面物语 · 把艾欧泽亚，带到你的桌面。">
   <p><strong>FF14 玩家自制 Windows 桌宠　·　永久免费　·　国服冒险助手</strong></p>
-  <p><a href="https://github.com/AkiiSeacat/Eorzea-Desktop-Story/releases">查看发布进度</a>　✦　<a href="#start">上手指南</a>　✦　<a href="https://github.com/AkiiSeacat/Eorzea-Desktop-Story/issues/new">反馈问题</a></p>
+  <p><a href="https://github.com/AkiiSeacat/Eorzea-Desktop-Story/releases/latest">下载 Windows 版</a>　✦　<a href="#start">上手指南</a>　✦　<a href="https://github.com/AkiiSeacat/Eorzea-Desktop-Story/issues/new">反馈问题</a></p>
 </div>
 
-> **V1.0 准备中**　目前还没有公开安装包。发布后请到 [Releases](https://github.com/AkiiSeacat/Eorzea-Desktop-Story/releases) 下载 Windows 安装程序。百度网盘入口也会放在发行说明中。
+> **V1.0 · 启程**　[下载 Windows 安装程序](https://github.com/AkiiSeacat/Eorzea-Desktop-Story/releases/latest)　·　[安装与升级指南](./GUIDE.md)　·　百度网盘备用链接和提取码见发行说明。
 
 ## 下线以后，谁还在敲键盘？
 
@@ -47,7 +47,7 @@
 
 ## 上手指南
 
-首次安装或从试用版升级，请先看[安装、备份与常见问题](./GUIDE.md)。公开发布后，在 [Releases](https://github.com/AkiiSeacat/Eorzea-Desktop-Story/releases) 的 **Assets** 中选择 Windows 安装程序。安装时可自选目录。
+首次安装或从试用版升级，请先看[安装、备份与常见问题](./GUIDE.md)。在 [Releases](https://github.com/AkiiSeacat/Eorzea-Desktop-Story/releases) 的 **Assets** 中选择 Windows 安装程序。安装时可自选目录。
 
 | 想做什么 | 在哪里操作 |
 | --- | --- |
