@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="./assets/cover.png" width="100%" alt="艾欧泽亚桌面物语 · 即使离开艾欧泽亚，冒险也仍在继续。">
-  <p><strong>Windows 桌宠　·　45 个职业与基础职业　·　国服冒险助手</strong></p>
+  <img src="./assets/cover-v1.jpg" width="100%" alt="艾欧泽亚桌面物语 · 把艾欧泽亚，带到你的桌面。">
+  <p><strong>FF14 玩家自制 Windows 桌宠　·　永久免费　·　国服冒险助手</strong></p>
   <p><a href="https://github.com/AkiiSeacat/Eorzea-Desktop-Story/releases">查看发布进度</a>　✦　<a href="#start">上手指南</a>　✦　<a href="https://github.com/AkiiSeacat/Eorzea-Desktop-Story/issues/new">反馈问题</a></p>
 </div>
 
-> **当前进度 · 试用中**　安装包尚未公开。发布后请到 [Releases](https://github.com/AkiiSeacat/Eorzea-Desktop-Story/releases) 下载，绿色 Code 按钮里的 ZIP 只包含仓库文件。
+> **V1.0 准备中**　目前还没有公开安装包。发布后请到 [Releases](https://github.com/AkiiSeacat/Eorzea-Desktop-Story/releases) 下载 Windows 安装程序。百度网盘入口也会放在发行说明中。
 
 ## 下线以后，谁还在敲键盘？
 
@@ -17,7 +17,7 @@
 
 ## 先选主职，再去幻化
 
-给白魔戴上女仆发带，给占星换上校服和天球仪，或者让骑士坐在键盘前陪你加班。喜欢清爽的线条还是细腻的金边？在「设置 → 画风与幻化」里随时切换。
+从战斗、生产、采集共 45 个职业与基础职业里挑一个伙伴。给战士戴上女仆发带，给占星换上校服和天球仪，或者让骑士坐在键盘前陪你加班。喜欢清爽的线条还是细腻的金边？在「设置 → 画风与幻化」里随时切换。
 
 ![两种画风下的白魔、占星、钐镰客和敲键盘的骑士](./assets/styles.png)
 
@@ -35,7 +35,7 @@
 
 ## 下一竿，等一条红龙
 
-打开「冒险助手 → 钓鱼时钟」，搜索 **红龙**。先备好蓝矶沙蚕，钓到苦尔鳗，再以小钓大。点「前置详情」查看条件，点「开启提醒」选择提前量。
+右键点桌宠，再选「冒险助手 → 钓鱼时钟」，搜索 **红龙**。先备好蓝矶沙蚕，钓到苦尔鳗，再以小钓大。点「前置详情」查看条件，选好提前量，再点「开启提醒」。钓到以后，回来手动点「标记钓获」。
 
 ![红龙鱼窗示例，包含钓场、前置天气、当前天气、鱼饵链和提醒开关](./assets/fishing.png)
 
@@ -47,7 +47,7 @@
 
 ## 上手指南
 
-公开发布后，在 [Releases](https://github.com/AkiiSeacat/Eorzea-Desktop-Story/releases) 的 **Assets** 中选择 Windows 安装程序。安装时可自选目录。
+首次安装或从试用版升级，请先看[安装、备份与常见问题](./GUIDE.md)。公开发布后，在 [Releases](https://github.com/AkiiSeacat/Eorzea-Desktop-Story/releases) 的 **Assets** 中选择 Windows 安装程序。安装时可自选目录。
 
 | 想做什么 | 在哪里操作 |
 | --- | --- |
@@ -70,7 +70,18 @@
 </details>
 
 <details>
+<summary><strong>可以分享自己的幻化吗？</strong></summary>
+
+可以在「陪伴笔记」里保存纪念卡，把搭配分享给其他光之战士。欢迎在 [Issues](https://github.com/AkiiSeacat/Eorzea-Desktop-Story/issues) 分享你希望加入的发饰、面饰和套装创意。
+
+V1.0 支持内置幻化搭配和染色。外部幻化资源包导入是后续计划，目前还不能安装玩家自制素材。
+
+</details>
+
+<details>
 <summary><strong>资料与致谢</strong></summary>
+
+本项目永久免费，不以盈利为目的。这个仓库用于作品展示、发布安装包和收集反馈。V1.0 暂不公开程序源码。
 
 感谢 [FFXIV 国服数据表](https://github.com/thewakingsands/ffxiv-datamining-cn)、[Fish Tracker](https://github.com/icykoneko/ff14-fish-tracker-app) 和[鱼糕](https://fish.ffmomola.com/)为资料整理与核对提供参考。更多来源及第三方许可见软件内「关于软件 → 资料与致谢」。
 
