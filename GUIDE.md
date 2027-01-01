@@ -4,12 +4,12 @@
 
 ## 第一次安装
 
-1. 在对应版本的发行页面展开 **Assets**，选择文件名含「安装程序」的 Windows 可执行文件。也可使用同一发行说明里的百度网盘链接。主页的 Code 下载和自动生成的 Source code 压缩包都不含桌宠。
+1. 在对应版本的发行页面展开 **Assets**，选择**StarPet-1.0-Setup.exe**。主页的 Code 下载和自动生成的 Source code 压缩包都不含桌宠。
 2. V1.0 安装程序未进行数字签名。请确认文件来自作者发布的链接。需要核对文件时，可在 PowerShell 中运行下方命令，把路径改成实际安装包路径，对照同版本的 SHA256.txt。若结果不同，请停止安装并重新核实文件。
 3. 选择安装目录，按需勾选桌面快捷方式，点击「安装并启动」。第一次打开时，点一个职业小人就能开始。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath 'D:\下载\安装程序.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath 'D:\下载\StarPet-1.0-Setup.exe'
 ```
 
 ## 试用版玩家怎么保留进度？

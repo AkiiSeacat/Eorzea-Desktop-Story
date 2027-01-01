@@ -4,7 +4,7 @@
   <p><a href="https://github.com/AkiiSeacat/Eorzea-Desktop-Story/releases/latest">下载 Windows 版</a>　✦　<a href="#start">上手指南</a>　✦　<a href="https://github.com/AkiiSeacat/Eorzea-Desktop-Story/issues/new">反馈问题</a></p>
 </div>
 
-> **V1.0 · 启程**　[下载 Windows 安装程序](https://github.com/AkiiSeacat/Eorzea-Desktop-Story/releases/latest)　·　[安装与升级指南](./GUIDE.md)　·　百度网盘备用链接和提取码见发行说明。
+> **V1.0 · 启程**　[下载 Windows 安装程序](https://github.com/AkiiSeacat/Eorzea-Desktop-Story/releases/latest)　·　[安装与升级指南](./GUIDE.md)
 
 ## 下线以后，谁还在敲键盘？
 
